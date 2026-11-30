@@ -41,7 +41,7 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: fb39324f398389f3fc5709856f4aee31d460e8f0
+source-git-commit: c91e1492fa82d528f1f69892a1714787bb592e19
 workflow-type: tm+mt
 source-wordcount: '2181'
 ht-degree: 2%
@@ -95,7 +95,7 @@ Para coletar insights dos dados do Adobe Campaign, você pode usar relatórios p
 
 * Relatório de **[!UICONTROL Operating Systems]**
 
-  Para identificar a proporção de visitantes por sistema operacional e por versão, use este relatório. [Leia mais](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/analytics/reports/ac-reports/global-reports#operating-systems){target="_blank"} (documentação do Campaign v8).
+  Para identificar a proporção de visitantes por sistema operacional e por versão, use este relatório. [Leia mais](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/ac-reports/global-reports#operating-systems){target="_blank"} (documentação do Campaign v8).
 
   Você pode visualizar o detalhamento dos visitantes por sistema operacional em relação ao número total de visitantes.
 
@@ -107,7 +107,7 @@ Para coletar insights dos dados do Adobe Campaign, você pode usar relatórios p
 
 * Relatório de **[!UICONTROL Breakdown of opens]**
 
-  Para identificar a proporção de aberturas de email por sistema operacional, use este relatório. [Leia mais](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/analytics/reports/ac-reports/global-reports#breakdown-of-opens){target="_blank"} (documentação do Campaign v8).
+  Para identificar a proporção de aberturas de email por sistema operacional, use este relatório. [Leia mais](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/ac-reports/global-reports#breakdown-of-opens){target="_blank"} (documentação do Campaign v8).
 
   ![](../../reporting/using/assets/dlv_useragent_report.png)
 
@@ -127,7 +127,7 @@ Neste exemplo, um profissional de marketing deseja enviar uma oferta de recompen
 
   ![](assets/identify-email-open-tracking-2.png)
 
-* Você pode usar um filtro predefinido. Consulte a [documentação do Campaign v8](https://experienceleague.adobe.com/docs/campaign/automation/workflows/use-cases/designing-queries/create-a-filter.html?lang=pt-BR){target="_blank"}.
+* Você pode usar um filtro predefinido. Consulte a [documentação do Campaign v8](https://experienceleague.adobe.com/docs/campaign/automation/workflows/use-cases/designing-queries/create-a-filter.html){target="_blank"}.
 
   ![](assets/identify-email-open-tracking-3.png)
 
@@ -172,7 +172,7 @@ Este exemplo mostra uma implementação personalizada em um único fluxo de trab
 >
 >É altamente recomendável testar e validar esse pacote em um ambiente de não produção.
 
-Baixe o [pacote de amostra](assets/PKG_Search_workflows_using_Opens_in_queries_V1.xml) e instale-o. [Saiba mais](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/developer/packages#import-packages){target="_blank"} (documentação do Campaign v8).
+Baixe o [pacote de amostra](assets/PKG_Search_workflows_using_Opens_in_queries_V1.xml) e instale-o. [Saiba mais](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/packages#import-packages){target="_blank"} (documentação do Campaign v8).
 
 Após instalar o pacote, você pode acessar o workflow a partir da pasta que contém os workflows técnicos prontos na sua instância:
 
@@ -360,7 +360,7 @@ Recomendamos que você preserve esses dados por vários motivos:
 
 * Esses dados são retidos pela Adobe Campaign por um período limitado. O período de retenção varia, dependendo da configuração da sua instância.
 
-  Verifique a configuração da sua instância. [Leia mais](../../platform/using/privacy-management.md#data-retention).
+  Verifique a configuração da sua instância. [Leia mais](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/privacy/security#consent){target="_blank"}.
 
 * Além das alterações recentes do Apple, você pode usar os dados de rastreamento para adicionar imenso valor e impulsionar o engajamento do seu público-alvo.
 * O Apple pode trazer mais alterações ao aplicativo de email nativo e ao recurso de Proteção de privacidade de email.
