@@ -41,10 +41,10 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 59d78c785d8984861fd537c2f64f82a7d2d77fbf
+source-git-commit: fb39324f398389f3fc5709856f4aee31d460e8f0
 workflow-type: tm+mt
-source-wordcount: '2150'
-ht-degree: 1%
+source-wordcount: '2181'
+ht-degree: 2%
 ---
 # Proteção de privacidade de email no aplicativo de email do Apple
 
@@ -172,7 +172,7 @@ Este exemplo mostra uma implementação personalizada em um único fluxo de trab
 >
 >É altamente recomendável testar e validar esse pacote em um ambiente de não produção.
 
-Baixe o [pacote de amostra](assets/PKG_Search_workflows_using_Opens_in_queries_V1.xml) e instale-o. [Saiba mais](../../platform/using/working-with-data-packages.md#importing-packages).
+Baixe o [pacote de amostra](assets/PKG_Search_workflows_using_Opens_in_queries_V1.xml) e instale-o. [Saiba mais](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/developer/packages#import-packages){target="_blank"} (documentação do Campaign v8).
 
 Após instalar o pacote, você pode acessar o workflow a partir da pasta que contém os workflows técnicos prontos na sua instância:
 
@@ -369,11 +369,11 @@ Por todos esses motivos, recomendamos que você exporte esses dados o mais rápi
 
 #### Como posso preservar os dados de rastreamento?
 
-Para preservar os dados de rastreamento, é necessário exportá-los do Adobe Campaign para o sistema de informações. [Leia mais](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/data/import){target="_blank"} (documentação do Campaign v8).
+Para preservar os dados de rastreamento, é necessário exportá-los do Adobe Campaign para o sistema de informações. [Leia mais](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import){target="_blank"} (documentação do Campaign v8).
 
 >[!IMPORTANT]
 >
->O exemplo a seguir foca no esquema `nms:Recipient` pronto para uso, que é o esquema de perfil padrão. Se você usar mapeamentos de destino personalizados adicionais que são anexados a perfis personalizados, recomendamos estender essa estratégia de exportação para todas as tabelas de logs personalizadas. [Leia mais](../../configuration/using/target-mapping.md).
+>O exemplo a seguir foca no esquema `nms:Recipient` pronto para uso, que é o esquema de perfil padrão. Se você usar mapeamentos de destino personalizados adicionais que são anexados a perfis personalizados, recomendamos estender essa estratégia de exportação para todas as tabelas de logs personalizadas. [Leia mais](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/target-mapping){target="_blank"} (documentação do Campaign v8).
 
 ##### Princípio
 

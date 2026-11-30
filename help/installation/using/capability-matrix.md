@@ -18,7 +18,7 @@ feature_v2:
 subfeature_v2:
   - id: e656c701-3899-4db3-989c-de0980ddfffa
     internal-label: Installation
-source-git-commit: 4ae19a379120bb39444c3e81392a7dbb0b6da3ba
+source-git-commit: 62ea0fc1f8ee3e06d1edb6b6f5fc412e6120a4fc
 workflow-type: tm+mt
 source-wordcount: '337'
 ht-degree: 53%
@@ -43,8 +43,8 @@ Os diferentes modelos de hospedagem foram introduzidos [nesta seção](../../ins
 | Gerenciamento da plataforma Mid-sourcing | Por demanda | Por demanda | Disponível | [Saiba mais](../../installation/using/mid-sourcing-server.md) |
 | Renderização da caixa de entrada via Litmus | Por demanda | Por demanda | Disponível | [Saiba mais](../../delivery/using/inbox-rendering.md) |
 | Integração com IMS (Adobe ID) | Por demanda | Por demanda | Por demanda | [Saiba mais](../../integrations/using/about-adobe-id.md) |
-| Criptografar/descriptografar dados para transferências de arquivos | Por demanda | Disponível | Disponível | [Saiba mais](../../platform/using/unzip-decrypt.md) |
-| Compactação/descompactação de arquivos | Por demanda | Disponível | Disponível | [Saiba mais](../../platform/using/unzip-decrypt.md) |
+| Criptografar/descriptografar dados para transferências de arquivos | Por demanda | Disponível | Disponível | [Saiba mais](../../platform/using/import-and-export-data.md) |
+| Compactação/descompactação de arquivos | Por demanda | Disponível | Disponível | [Saiba mais](../../platform/using/import-and-export-data.md) |
 | Delegação de nome de domínio | Por demanda | Por demanda | Indisponível | [Saiba mais](https://experienceleague.adobe.com/docs/control-panel/using/subdomains-and-certificates/setting-up-new-subdomain.html?lang=pt-BR) |
 | Instalação do SpamAssassin | Por demanda | Disponível | Disponível | [Saiba mais](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/send/deliverability-management/spamassassin){target="_blank"} (documentação do Campaign v8) |
 | Acesso aos relatórios de entrega | Disponível | Por demanda | Disponível | [Saiba mais](../../delivery/using/about-delivery-monitoring.md#deliverability-monitoring) |

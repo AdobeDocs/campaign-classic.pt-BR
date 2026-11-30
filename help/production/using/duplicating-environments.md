@@ -27,9 +27,9 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a43e591a565a18d79f583d975e3e812c5435b0c0
+source-git-commit: b465480b35e0fa38bee7a1760a05f984b46e9366
 workflow-type: tm+mt
-source-wordcount: '1321'
+source-wordcount: '1335'
 ht-degree: 3%
 ---
 # Ambientes duplicados{#duplicating-environments}
@@ -121,7 +121,7 @@ Verifique se o número de opções/contas exportadas é igual ao número de linh
 >
 >O número de linhas a serem exportadas em uma exportação de pacote é 1000 linhas. Se o número de opções ou contas externas for superior a 1000, você deverá realizar várias exportações.
 > 
->Para obter mais informações, consulte [esta seção](../../platform/using/working-with-data-packages.md#exporting-packages).
+>Para obter mais informações, consulte [esta seção](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/developer/packages#export-packages){target="_blank"} (documentação do Campaign v8).
 
 >[!NOTE]
 >
