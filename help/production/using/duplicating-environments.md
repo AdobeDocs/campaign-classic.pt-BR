@@ -121,7 +121,7 @@ Verifique se o número de opções/contas exportadas é igual ao número de linh
 >
 >O número de linhas a serem exportadas em uma exportação de pacote é 1000 linhas. Se o número de opções ou contas externas for superior a 1000, você deverá realizar várias exportações.
 > 
->Para obter mais informações, consulte [esta seção](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/packages#export-packages){target="_blank"} (documentação do Campaign v8).
+>Para obter mais informações, consulte [esta seção](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/developer/packages#export-packages){target="_blank"} (documentação do Campaign v8).
 
 >[!NOTE]
 >
