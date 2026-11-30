@@ -129,7 +129,7 @@ Esta seção lista os recursos e funcionalidades removidos do Campaign Classic.
   <tr>
   <td>Autenticação OAuth (OAuth e JWT)<br></td>
   <td><p> A autenticação da integração de acionadores para acessar o pipeline (originalmente baseada na configuração de autenticação OAuth) foi alterada e movida para o Adobe I/O. Este modo de autenticação foi descontinuado no Campaign 20.3.<p>
-  <p>Se você estava usando a integração do Triggers, saiba como adaptar sua implementação <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/ac-triggers" target="_blank">nesta página</a> (documentação do Campaign v8).</p> 
+  <p>Se você estava usando a integração do Triggers, saiba como adaptar sua implementação <a href="https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/connect/ac-triggers" target="_blank">nesta página</a> (documentação do Campaign v8).</p> 
   <p>Para obter mais informações sobre a depreciação da Autenticação OAuth, consulte esta <a href="https://github.com/AdobeDocs/analytics-1.4-apis/blob/master/docs/APIEOL.md">página</a></p> 
   <!--p><em>Target removal date: October 20, 2021. Hosted environments benefit from an extension until May 25, 2022. </em></p-->
   </td>

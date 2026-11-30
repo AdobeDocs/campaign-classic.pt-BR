@@ -44,11 +44,11 @@ ht-degree: 33%
 ---
 # Outras especificidades de integração do v7 {#other-v7-specificities}
 
-As seguintes integrações são comuns ao Campaign v7 e v8. Eles estão documentados na [documentação do Campaign v8](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/integration){target="_blank"}. Esta página descreve o que se aplica somente a implantações locais e híbridas.
+As seguintes integrações são comuns ao Campaign v7 e v8. Eles estão documentados na [documentação do Campaign v8](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/connect/integration){target="_blank"}. Esta página descreve o que se aplica somente a implantações locais e híbridas.
 
 ## Experience Cloud Triggers {#triggers}
 
-Para obter mais informações sobre como usar este recurso, consulte a [documentação do Campaign v8](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/ac-triggers){target="_blank"}.
+Para obter mais informações sobre como usar este recurso, consulte a [documentação do Campaign v8](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/connect/ac-triggers){target="_blank"}.
 
 Estas são as especificidades para implantações locais e híbridas:
 
@@ -69,7 +69,7 @@ Estas são as especificidades para implantações locais e híbridas:
 
 ## Adobe Experience Manager {#aem}
 
-Para obter mais informações sobre como usar este recurso, consulte a [documentação do Campaign v8](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/ac-aem){target="_blank"}.
+Para obter mais informações sobre como usar este recurso, consulte a [documentação do Campaign v8](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/connect/ac-aem){target="_blank"}.
 
 Estas são as especificidades para implantações locais e híbridas:
 
@@ -97,7 +97,7 @@ Os ativos compartilhados da Adobe Experience Cloud podem ser usados em seus emai
 
      ![](assets/dam_insert_image_standard.png)
 
-   * Se estiver usando o [modo de edição avançado](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/content/editing-html-content/about-campaign-html-editor){target="_blank"} (documentação do Campaign v8) (DCE), vá para um bloco de imagem e, por meio do menu contextual, selecione **[!UICONTROL Select a shared asset]**.
+   * Se estiver usando o [modo de edição avançado](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/content/editing-html-content/about-campaign-html-editor){target="_blank"} (documentação do Campaign v8) (DCE), vá para um bloco de imagem e, por meio do menu contextual, selecione **[!UICONTROL Select a shared asset]**.
 
      ![](assets/dam_insert_image_dce.png)
 
@@ -113,11 +113,11 @@ Os ativos compartilhados da Adobe Experience Cloud podem ser usados em seus emai
 
 >[!NOTE]
 >
->Se você usar a integração com o Adobe Target, poderá usar uma imagem compartilhada como uma imagem padrão. Consulte [esta página](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/ac-at){target="_blank"} (documentação do Campaign v8).
+>Se você usar a integração com o Adobe Target, poderá usar uma imagem compartilhada como uma imagem padrão. Consulte [esta página](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/connect/ac-at){target="_blank"} (documentação do Campaign v8).
 
 ## Adobe Target {#target}
 
-Para obter mais informações sobre como usar este recurso, consulte a [documentação do Campaign v8](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/ac-at){target="_blank"}.
+Para obter mais informações sobre como usar este recurso, consulte a [documentação do Campaign v8](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/connect/ac-at){target="_blank"}.
 
 Estas são as especificidades para implantações locais e híbridas:
 
@@ -148,7 +148,7 @@ Para configurar essa integração no Adobe Campaign, siga as etapas abaixo:
 
 ## Compartilhamento de público-alvo {#audience-sharing}
 
-Para obter mais informações sobre como usar este recurso, consulte a [documentação do Campaign v8](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/audience/create-audiences/shared-audiences){target="_blank"}.
+Para obter mais informações sobre como usar este recurso, consulte a [documentação do Campaign v8](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/audience/create-audiences/shared-audiences){target="_blank"}.
 
 Estas são as especificidades para implantações locais e híbridas:
 

@@ -47,11 +47,11 @@ O Adobe Campaign oferece uma tabela de recipients integrada à qual funções e 
 >
 >Como parte da transição do Campaign v7 para o v8, o conjunto de documentações do Campaign Classic foi simplificado e reorganizado. Os recursos comuns agora estão disponíveis apenas no conjunto de documentações do Campaign v8. Esta página lista as páginas que descrevem como usar uma tabela de recipient personalizada.
 >
->[![imagem](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/custom-recipient){target="_blank"}
+>[![imagem](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/developer/schemas-forms/custom-recipient){target="_blank"}
 
 ## Usar uma tabela de recipient personalizada na documentação do Campaign v8 {#v8-documentation}
 
-* [Usar uma tabela de recipient personalizada](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/custom-recipient){target="_blank"} (documentação do Campaign v8): princípios, benefícios, recomendações e limitações.
+* [Usar uma tabela de recipient personalizada](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/developer/schemas-forms/custom-recipient){target="_blank"} (documentação do Campaign v8): princípios, benefícios, recomendações e limitações.
 * [Características do esquema](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/schema-characteristics){target="_blank"} (documentação do Campaign v8): os esquemas necessários para uma tabela de destinatários personalizada.
 * [Target mapping](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/target-mapping){target="_blank"} (documentação do Campaign v8): criar os esquemas vinculados à tabela personalizada e ao target mapping.
 * [Configurando a interface](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/configuring-the-interface){target="_blank"} (documentação do Campaign v8): configure o console para funcionar com a tabela personalizada.

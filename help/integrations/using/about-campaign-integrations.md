@@ -53,9 +53,9 @@ A lista completa de soluções da Adobe e serviços de aplicativos que podem ser
 
 >[!NOTE]
 >
->Como parte da transição do Campaign v7 para o v8, o conjunto de documentações do Campaign Classic foi simplificado e reorganizado. Os recursos comuns agora estão disponíveis apenas no conjunto de documentações do Campaign v8. Para saber mais sobre como conectar o Campaign com suas soluções, consulte a [documentação do Campaign v8](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/integration){target=_blank}.
+>Como parte da transição do Campaign v7 para o v8, o conjunto de documentações do Campaign Classic foi simplificado e reorganizado. Os recursos comuns agora estão disponíveis apenas no conjunto de documentações do Campaign v8. Para saber mais sobre como conectar o Campaign com suas soluções, consulte a [documentação do Campaign v8](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/connect/integration){target=_blank}.
 >
->[![imagem](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/integration){target="_blank"}
+>[![imagem](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/connect/integration){target="_blank"}
 
 >[!CAUTION]
 >
@@ -96,15 +96,15 @@ Essas integrações são comuns ao Campaign v7 e v8. Eles são documentados some
  <tbody> 
   <tr> 
    <td> <strong>Adobe Experience Manager</strong><br /> </td> 
-   <td> Configure essa integração para criar conteúdos de email ou formulários mapeados para o banco de dados do Adobe Campaign diretamente no <strong>Adobe Experience Manager</strong>.<br /> <p><a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/ac-aem" target="_blank">Saiba mais</a> sobre a integração Adobe Campaign – Adobe Experience Manager. Consulte também <a href="other-v7-specificities.md#aem">especificações locais e híbridas</a>.</p><br /> </td> 
+   <td> Configure essa integração para criar conteúdos de email ou formulários mapeados para o banco de dados do Adobe Campaign diretamente no <strong>Adobe Experience Manager</strong>.<br /> <p><a href="https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/connect/ac-aem" target="_blank">Saiba mais</a> sobre a integração Adobe Campaign – Adobe Experience Manager. Consulte também <a href="other-v7-specificities.md#aem">especificações locais e híbridas</a>.</p><br /> </td> 
   </tr> 
   <tr> 
    <td> <strong>Adobe Target</strong><br /> </td> 
-   <td> Configure essa integração para inserir imagens que são computadas dinamicamente pelo <strong>Adobe Target</strong> ao abrir o email criado e enviado pelo Adobe Campaign.<br /> <p><a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/ac-at" target="_blank">Saiba mais</a> sobre a integração do Adobe Campaign e Adobe Target. Consulte também <a href="other-v7-specificities.md#target">especificações locais e híbridas</a>.</p><br /> </td> 
+   <td> Configure essa integração para inserir imagens que são computadas dinamicamente pelo <strong>Adobe Target</strong> ao abrir o email criado e enviado pelo Adobe Campaign.<br /> <p><a href="https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/connect/ac-at" target="_blank">Saiba mais</a> sobre a integração do Adobe Campaign e Adobe Target. Consulte também <a href="other-v7-specificities.md#target">especificações locais e híbridas</a>.</p><br /> </td> 
   </tr> 
   <tr> 
    <td> <strong>Adobe Audience Manager</strong><br /> </td> 
-   <td> Configure essa integração para compartilhar públicos entre as soluções da CX Enterprise e os aplicativos que você usa.<br /> <p><a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/audience/create-audiences/shared-audiences" target="_blank">Saiba mais</a> sobre as integrações do Adobe Campaign e Adobe Audience Manager. Consulte também <a href="other-v7-specificities.md#audience-sharing">especificações locais e híbridas</a>.</p><br /> </td> 
+   <td> Configure essa integração para compartilhar públicos entre as soluções da CX Enterprise e os aplicativos que você usa.<br /> <p><a href="https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/audience/create-audiences/shared-audiences" target="_blank">Saiba mais</a> sobre as integrações do Adobe Campaign e Adobe Audience Manager. Consulte também <a href="other-v7-specificities.md#audience-sharing">especificações locais e híbridas</a>.</p><br /> </td> 
   </tr> 
   <tr> 
    <td> <strong>Ativos</strong><br /> </td> 
@@ -116,7 +116,7 @@ Essas integrações são comuns ao Campaign v7 e v8. Eles são documentados some
   </tr> 
   <tr> 
    <td> <strong>Experience Cloud Triggers</strong><br /> </td> 
-   <td> Configure a integração dos <strong>Adobe Experience Cloud Triggers</strong>e o Adobe Campaign para enviar emails personalizados a clientes como uma resposta a comportamentos específicos que são detectados no site pelo Adobe Analytics.<br /> <p><a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/ac-triggers" target="_blank">Saiba mais</a> sobre a integração do Adobe Campaign e o Experience Cloud Triggers. Consulte também <a href="other-v7-specificities.md#triggers">especificações locais e híbridas</a>.</p><br /> </td> 
+   <td> Configure a integração dos <strong>Adobe Experience Cloud Triggers</strong>e o Adobe Campaign para enviar emails personalizados a clientes como uma resposta a comportamentos específicos que são detectados no site pelo Adobe Analytics.<br /> <p><a href="https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/connect/ac-triggers" target="_blank">Saiba mais</a> sobre a integração do Adobe Campaign e o Experience Cloud Triggers. Consulte também <a href="other-v7-specificities.md#triggers">especificações locais e híbridas</a>.</p><br /> </td> 
   </tr> 
  </tbody> 
 </table>
