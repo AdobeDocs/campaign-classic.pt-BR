@@ -37,9 +37,9 @@ topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
 source-git-commit: 00c9aab788ae3d4fb600d08b9ab9604e3a14d7af
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '582'
-ht-degree: 95%
+ht-degree: 100%
 ---
 # Marketing viral e social{#viral-and-social-marketing}
 

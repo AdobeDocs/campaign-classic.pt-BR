@@ -38,9 +38,9 @@ topic_v2:
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
 source-git-commit: 0fdce84d7da1ff42a406ace8f1a180f6a426646a
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '390'
-ht-degree: 91%
+ht-degree: 100%
 ---
 # Introdução ao canal de aplicativo móvel{#about-mobile-app-channel}
 

@@ -11,7 +11,7 @@ nudge: false
 source-git-commit: c91e1492fa82d528f1f69892a1714787bb592e19
 workflow-type: tm+mt
 source-wordcount: '1217'
-ht-degree: 96%
+ht-degree: 99%
 ---
 
 # Documentação do Adobe Campaign Classic v7 {#using}
@@ -160,7 +160,7 @@ ht-degree: 96%
     + [Princípio de configuração](production/using/configuration-principle.md)
     + [Princípio operacional](production/using/operating-principle.md)
     + [Administração](production/using/administration.md)
-    + [Porta Syslogd e zonas de segurança](production/using/syslogd-port-and-security-zones.md)
+    + [Porta do Syslogd e zonas de segurança](production/using/syslogd-port-and-security-zones.md)
     + [Arquivos de log](production/using/log-files.md)
     + [Monitorar processos](production/using/monitoring-processes.md)
     + [Comandos usuais](production/using/usual-commands.md)
@@ -369,7 +369,7 @@ ht-degree: 96%
     + [Configurar acesso ao relatório](reporting/using/configuring-access-to-the-report.md)
     + [Ações em relatórios](reporting/using/actions-on-reports.md)
   + [Criar relatórios com cubos](reporting/using/ac-cubes.md)
-+ Integrar com [!DNL Adobe CX Enterprise] {#integrating-with-adobe-experience-cloud}
++ Integrar ao [!DNL Adobe CX Enterprise] {#integrating-with-adobe-experience-cloud}
   + [Introdução às integrações do Campaign](integrations/using/about-campaign-integrations.md)
   + [Crie sua conta técnica da Adobe](integrations/using/oauth-technical-account.md)
   + Origens e destinos da Adobe Experience Platform {#aep-sources-destinations}

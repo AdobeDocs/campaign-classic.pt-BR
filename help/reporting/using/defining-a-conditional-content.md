@@ -29,9 +29,9 @@ topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
 source-git-commit: 00c9aab788ae3d4fb600d08b9ab9604e3a14d7af
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '285'
-ht-degree: 81%
+ht-degree: 100%
 ---
 # Definir um conteúdo condicional{#defining-a-conditional-content}
 
@@ -49,7 +49,7 @@ Para exibir parte de um relatório condicional, é preciso definir suas condiç�
 
 As condições de visibilidade podem depender do status do operador, nos itens selecionados ou inseridos na página do relatório.
 
-Exemplos mostrando a exibição condicional de itens em uma página são fornecidos em [esta seção](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/content/web-forms/form-rendering#defining-fields-conditional-display){target="_blank"} (documentação do Campaign v8).
+Exemplos mostrando a exibição condicional de itens em uma página são fornecidos [nesta seção](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/content/web-forms/form-rendering#defining-fields-conditional-display){target="_blank"} (documentação do Campaign v8).
 
 No exemplo a seguir, a condição de exibição depende do idioma:
 

@@ -35,9 +35,9 @@ topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
 source-git-commit: 9753491edbeba9df2c0a9dcf53b3bd5ea87c32ca
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '1291'
-ht-degree: 96%
+ht-degree: 100%
 ---
 # Configurar instâncias {#creating-a-shared-connection}
 
@@ -49,7 +49,7 @@ Para usar os recursos de mensagens transacionais, é necessário configurar as i
 
 >[!IMPORTANT]
 >
->Extensões de esquema afetaram os recursos usados por [fluxos de trabalho técnicos do Centro de Mensagens](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/config/settings/transactional-msg-settings#technical-workflows){target="_blank"} (documentação do Campaign v8) em instâncias de controle ou de execução que precisam ser duplicadas nas outras instâncias usadas pelo módulo de mensagens transacionais.
+>As extensões de esquema que afetaram os recursos usados pelos [fluxos de trabalho técnicos do Centro de mensagens](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/config/settings/transactional-msg-settings#technical-workflows){target="_blank"} (documentação do Campaign v8) nas instâncias de controle ou de execução precisam ser duplicadas nas outras instâncias usadas pelo Módulo de mensagens transacionais.
 
 Você também precisa especificar e conectar as instâncias de execução às instâncias de controle.
 

@@ -29,9 +29,9 @@ topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
 source-git-commit: 00c9aab788ae3d4fb600d08b9ab9604e3a14d7af
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '777'
-ht-degree: 95%
+ht-degree: 100%
 ---
 # Configurar acesso ao relatório{#configuring-access-to-the-report}
 

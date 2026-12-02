@@ -30,9 +30,9 @@ subfeature_v2:
   - id: a14877cc-63b1-41d9-bf0b-5f97cadd0417
     internal-label: Configuration guidelines
 source-git-commit: 1b8805ac952da110858c88fc2c252aece69ad2bf
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '360'
-ht-degree: 91%
+ht-degree: 100%
 ---
 # Configuração de IMS{#configuring-ims}
 
@@ -43,12 +43,12 @@ ht-degree: 91%
 
 ## Pré-requisitos {#prerequisites}
 
-* Você deve ter um nome e uma ID de organização [!DNL Adobe CX Enterprise]. Para encontrar a ID da sua organização, consulte [esta página](https://experienceleague.adobe.com/docs/core-services/interface/administration/organizations.html?lang=pt-BR){_blank}.
+* Você deve ter um nome e ID da organização do [!DNL Adobe CX Enterprise]. Para encontrar a ID da sua organização, consulte [esta página](https://experienceleague.adobe.com/docs/core-services/interface/administration/organizations.html?lang=pt-BR){_blank}.
 * Você precisa adicionar usuários no [!DNL CX Enterprise]. Para obter mais informações, consulte [esta página](https://experienceleague.adobe.com/docs/core-services/interface/administration/admin-getting-started.html?lang=pt-BR){_blank}.
 
 >[!NOTE]
 >
->Verifique se os seus usuários estão vinculados aos grupos [!DNL CX Enterprise] que serão sincronizados com o Adobe Campaign. [Saiba mais](#configuring-the-external-account).
+>Certifique-se de que os usuários estão vinculados aos grupos do [!DNL CX Enterprise] que serão sincronizados com o Adobe Campaign. [Saiba mais](#configuring-the-external-account).
 
 ## Atualização do console {#updating-the-console}
 

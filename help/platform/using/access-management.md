@@ -34,9 +34,9 @@ topic_v2:
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
 source-git-commit: 0fdce84d7da1ff42a406ace8f1a180f6a426646a
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '282'
-ht-degree: 47%
+ht-degree: 100%
 ---
 # Introdução às permissões{#access-management}
 
@@ -50,7 +50,7 @@ O Adobe Campaign permite definir e gerenciar os direitos atribuídos aos diverso
 >
 >Como parte da transição do Campaign v7 para o v8, o conjunto de documentações do Campaign Classic foi simplificado e reorganizado. Os recursos comuns agora estão disponíveis apenas no conjunto de documentações do Campaign v8. Para saber mais sobre permissões e como definir permissões em pastas, consulte a documentação do Campaign v8:
 >
->* [Introdução a permissões](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/permissions/gs-permissions){target="_blank"}
+>* [Introdução às permissões](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/permissions/gs-permissions){target="_blank"}
 >* [Adicionar permissões em pastas](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/permissions/folder-permissions){target="_blank"}
 >
 >[![imagem](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/permissions/gs-permissions){target="_blank"}
@@ -61,12 +61,12 @@ O Adobe Campaign permite definir e gerenciar os direitos atribuídos aos diverso
 >
 >A partir do Campaign Classic v7.3.1, todos os operadores deverão usar o [Sistema de gerenciamento de identidades da Adobe (IMS)](https://helpx.adobe.com/br/enterprise/using/identity.html){target="_blank"} para conectar-se ao Campaign.
 >
->A autenticação nativa com logon/senha ainda está disponível no Campaign v7. No entanto, para reforçar a segurança e o processo de autenticação, a Adobe Campaign recomenda migrar todos os operadores existentes da autenticação nativa para o Adobe IMS. Observe que, no Campaign v8, a conexão com autenticação nativa não é permitida.
+>A autenticação nativa com logon/senha ainda está disponível no Campaign v7. No entanto, para reforçar a segurança e o processo de autenticação, o Adobe Campaign recomenda migrar todos os operadores existentes da autenticação nativa para o Adobe IMS. Observe que, no Campaign v8, a conexão com autenticação nativa não é permitida.
 
-* Para migrar seus operadores, consulte [Migrar usuários para IMS](../../technotes/using/migrate-users-to-ims.md).
-* Para migrar o modo de autenticação dos usuários finais, consulte [Modo de autenticação do usuário final](../../technotes/using/ac-ims.md).
+* Para migrar operadores, consulte [Migrar usuários para o IMS](../../technotes/using/migrate-users-to-ims.md).
+* Para migrar o modo de autenticação dos usuários finais, consulte [Migrar modo de autenticação do usuário final](../../technotes/using/ac-ims.md).
 
-Após essa migração, as permissões do são gerenciadas com o Adobe IMS. Saiba como configurá-los na [documentação do Campaign v8](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/permissions/gs-permissions){target="_blank"}.
+Após essa migração, as permissões serão gerenciadas pelo Adobe IMS. Saiba como configurá-las na [documentação do Campaign v8](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/permissions/gs-permissions){target="_blank"}.
 
 
 <!--
