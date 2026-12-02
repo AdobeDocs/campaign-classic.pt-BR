@@ -104,19 +104,19 @@ Essas integrações são comuns ao Campaign v7 e v8. Eles são documentados some
   </tr> 
   <tr> 
    <td> <strong>Adobe Audience Manager</strong><br /> </td> 
-   <td> Configure essa integração para compartilhar públicos-alvo entre as soluções e os aplicativos do CX Enterprise utilizados.<br /> <p><a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/audience/create-audiences/shared-audiences" target="_blank">Saiba mais</a> sobre as integrações do Adobe Campaign e Adobe Audience Manager. Consulte também <a href="other-v7-specificities.md#audience-sharing">especificações locais e híbridas</a>.</p><br /> </td> 
+   <td> Configure essa integração para compartilhar públicos-alvo entre as soluções e os aplicativos do CX Enterprise utilizados.<br /> <p><a href="https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/audience/create-audiences/shared-audiences" target="_blank">Saiba mais</a> sobre as integrações do Adobe Campaign e Adobe Audience Manager. Consulte também <a href="other-v7-specificities.md#audience-sharing">especificações locais e híbridas</a>.</p><br /> </td> 
   </tr> 
   <tr> 
    <td> <strong>Ativos</strong><br /> </td> 
-   <td> Configure essa integração para inserir ativos da biblioteca do CX Enterprise em emails e páginas de destino criadas no Adobe Campaign.<br /> <p><a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/configuring-access-to-assets" target="_blank">Saiba mais</a> sobre a integração Adobe Campaign - Assets. Consulte também <a href="other-v7-specificities.md#assets">especificações locais e híbridas</a>.</p><br /> </td> 
+   <td> Configure essa integração para inserir ativos da biblioteca do CX Enterprise em emails e páginas de destino criadas no Adobe Campaign.<br /> <p><a href="https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/connect/configuring-access-to-assets" target="_blank">Saiba mais</a> sobre a integração Adobe Campaign - Assets. Consulte também <a href="other-v7-specificities.md#assets">especificações locais e híbridas</a>.</p><br /> </td> 
   </tr> 
   <tr> 
    <td> <strong>AEM Assets</strong><br /> </td> 
-   <td> Configure essa integração para inserir ativos de sua biblioteca do <strong>AEM Assets</strong> em emails e páginas de destino criadas no Adobe Campaign.<br /> <p><a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/configuring-access-to-assets" target="_blank">Saiba mais</a> sobre a integração Adobe Campaign – AEM Assets. Consulte também <a href="other-v7-specificities.md#assets">especificações locais e híbridas</a>.</p><br /> </td> 
+   <td> Configure essa integração para inserir ativos de sua biblioteca do <strong>AEM Assets</strong> em emails e páginas de destino criadas no Adobe Campaign.<br /> <p><a href="https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/connect/configuring-access-to-assets" target="_blank">Saiba mais</a> sobre a integração Adobe Campaign – AEM Assets. Consulte também <a href="other-v7-specificities.md#assets">especificações locais e híbridas</a>.</p><br /> </td> 
   </tr> 
   <tr> 
    <td> <strong>Experience Cloud Triggers</strong><br /> </td> 
-   <td> Configure a integração dos <strong>Adobe Experience Cloud Triggers</strong>e o Adobe Campaign para enviar emails personalizados a clientes como uma resposta a comportamentos específicos que são detectados no site pelo Adobe Analytics.<br /> <p><a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/ac-triggers" target="_blank">Saiba mais</a> sobre a integração do Adobe Campaign e o Experience Cloud Triggers. Consulte também <a href="other-v7-specificities.md#triggers">especificações locais e híbridas</a>.</p><br /> </td> 
+   <td> Configure a integração dos <strong>Adobe Experience Cloud Triggers</strong>e o Adobe Campaign para enviar emails personalizados a clientes como uma resposta a comportamentos específicos que são detectados no site pelo Adobe Analytics.<br /> <p><a href="https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/connect/ac-triggers" target="_blank">Saiba mais</a> sobre a integração do Adobe Campaign e o Experience Cloud Triggers. Consulte também <a href="other-v7-specificities.md#triggers">especificações locais e híbridas</a>.</p><br /> </td> 
   </tr> 
  </tbody> 
 </table>
