@@ -36,7 +36,7 @@ topic_v2:
 source-git-commit: e737155048b50f18207ab7d2f3dfd4a4b0d48557
 workflow-type: tm+mt
 source-wordcount: '1202'
-ht-degree: 98%
+ht-degree: 99%
 ---
 # Atualizações da versão {#rn-overview}
 
@@ -198,4 +198,4 @@ Uma equipe dedicada de representantes de atendimento ao cliente, gerentes de pro
 * [Recursos descontinuados e removidos](../../rn/using/deprecated-features.md)
 * [Perguntas frequentes sobre atualização de build](../../platform/using/faq-build-upgrade.md)
 
-Para ser informado sobre novos lançamentos de solução do [!DNL Adobe CX Enterprise], inscreva-se na [Atualização Prioritária de Produto da Adobe](https://www.adobe.com/br/subscription/priority-product-update.html).
+Para receber informações sobre novos lançamentos de soluções do [!DNL Adobe CX Enterprise], inscreva-se na [Atualização prioritária de produtos da Adobe](https://www.adobe.com/br/subscription/priority-product-update.html).

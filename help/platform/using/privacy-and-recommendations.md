@@ -61,10 +61,10 @@ Reserve tempo para acessar a lista de [Verificação de segurança e privacidade
 
 Os seguintes tópicos de privacidade são comuns ao Campaign v7 e v8. Eles estão documentados na documentação do Campaign v8:
 
-* [Gerenciamento de privacidade](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/privacy/security#privacy-management){target="_blank"}: regulamentos (GDPR, CCPA, PDPA, LGPD, CASL, VCDPA e CPA), Direito de acesso e Direito ao esquecimento, gerenciamento de consentimento, retenção de dados e gerenciamento de direitos.
-* [Dados pessoais e personalidades](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/privacy/security#personal-data){target="_blank"}: as funções de Controlador de Dados, Processador de Dados e Titular de Dados.
+* [Gerenciamento de privacidade](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/privacy/security#privacy-management){target="_blank"}: regulamentos (GDPR, CCPA, PDPA, LGPD, CASL, VCDPA e CPA), Direito de acesso e Direito ao esquecimento, gerenciamento de consentimento, retenção de dados e gerenciamento de direitos.
+* [Dados pessoais e personalidades](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/privacy/security#personal-data){target="_blank"}: as funções de Controlador de Dados, Processador de Dados e Titular de Dados.
 * [Recusar a venda de informações pessoais (CCPA)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/privacy/privacy-ccpa){target="_blank"}: armazene e rastreie a opção de recusa da venda de dados pessoais.
-* [Recursos de rastreamento](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/privacy/security#tracking-capabilities){target="_blank"}: cookies, rastreamento de mensagens e rastreamento Web.
+* [Recursos de rastreamento](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/privacy/security#tracking-capabilities){target="_blank"}: cookies, rastreamento de mensagens e rastreamento Web.
 
 ## Privacidade no Campaign v7 {#v7-documentation}
 
