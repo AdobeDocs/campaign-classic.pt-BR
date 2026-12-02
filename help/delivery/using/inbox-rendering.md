@@ -45,13 +45,13 @@ topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
 source-git-commit: 0fdce84d7da1ff42a406ace8f1a180f6a426646a
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '312'
-ht-degree: 81%
+ht-degree: 100%
 ---
 # Renderização da caixa de entrada{#inbox-rendering}
 
-O Adobe Campaign aproveita a solução de teste de email [Litmus](https://litmus.com/email-testing) baseada na Web para capturar renderizações de email e disponibilizá-las em um relatório dedicado.
+O Adobe Campaign aproveita a solução de teste de email baseada na web [Litmus](https://litmus.com/email-testing) para capturar renderizações de email e disponibilizá-las em um relatório dedicado.
 
 >[!NOTE]
 >

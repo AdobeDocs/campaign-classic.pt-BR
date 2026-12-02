@@ -41,9 +41,9 @@ topic_v2:
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
 source-git-commit: 0fdce84d7da1ff42a406ace8f1a180f6a426646a
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '718'
-ht-degree: 93%
+ht-degree: 100%
 ---
 # Criar e gerenciar solicitações de privacidade {#privacy-request-ui}
 
@@ -51,7 +51,7 @@ Esta seção descreve como criar solicitações de Acesso e Exclusão e como ela
 
 >[!NOTE]
 >
->Como parte da transição do Campaign v7 para o v8, o conjunto de documentações do Campaign Classic foi simplificado e reorganizado. Os recursos comuns agora estão disponíveis apenas no conjunto de documentações do Campaign v8. Para saber mais sobre as tabelas pesquisadas ao processar solicitações de Privacidade, consulte a [documentação do Campaign v8](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/privacy/privacy#list-of-tables){target=_blank}.
+>Como parte da transição do Campaign v7 para o v8, o conjunto de documentações do Campaign Classic foi simplificado e reorganizado. Os recursos comuns agora estão disponíveis apenas no conjunto de documentações do Campaign v8. Para saber mais sobre as tabelas pesquisadas ao processar solicitações de privacidade, consulte a [documentação do Campaign v8](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/privacy/privacy#list-of-tables){target=_blank}.
 >
 >[![imagem](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/privacy/privacy#list-of-tables){target="_blank"}
 
@@ -78,7 +78,7 @@ Os fluxos de trabalho técnicos de privacidade são executados uma vez por dia e
 
 ![](assets/privacy-request-download.png)
 
-## Solicitações em lote por meio de workflows
+## Solicitações em lote por meio de fluxos de trabalho
 
 >[!IMPORTANT]
 >

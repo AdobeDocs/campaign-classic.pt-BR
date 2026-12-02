@@ -37,9 +37,9 @@ topic_v2:
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
 source-git-commit: 0fdce84d7da1ff42a406ace8f1a180f6a426646a
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '407'
-ht-degree: 96%
+ht-degree: 100%
 ---
 # Iniciar o Adobe Campaign {#launching-adobe-campaign}
 
