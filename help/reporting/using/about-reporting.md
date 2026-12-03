@@ -47,7 +47,7 @@ O Adobe Campaign permite produzir estatísticas sobre os dados do banco de dados
 * [Relatórios internos](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/analytics/reports/ac-reports/built-in-reports){target="_blank"}: como acessá-los, e os [relatórios globais](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/analytics/reports/ac-reports/global-reports){target="_blank"} e [relatórios de entrega](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/analytics/reports/ac-reports/delivery-reports){target="_blank"}.
 * [Práticas recomendadas para relatórios](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/best-practices){target="_blank"}: analise suas necessidades e otimize o design de seus relatórios.
 * [Analisar populações](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/analyzing-populations/about-descriptive-analysis){target="_blank"}: crie relatórios de análise descritiva com o assistente, gerencie-os e casos de uso.
-* [Criar novos relatórios](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/custom-reports){target="_blank"}: as principais etapas para criar um relatório personalizado e, em seguida, [criar um novo relatório](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/creating-a-new-report){target="_blank"}, coletar dados, tabelas, gráficos, layout, conteúdo condicional, recursos avançados, propriedades, acesso e ações.
+* [Criar novos relatórios](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/analytics/reports/custom-reports){target="_blank"}: as principais etapas para criar um relatório personalizado e, em seguida, [criar um novo relatório](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/creating-a-new-report){target="_blank"}, coletar dados, tabelas, gráficos, layout, conteúdo condicional, recursos avançados, propriedades, acesso e ações.
 * [Introdução aos cubos](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/analytics/reports/cubes/gs-cubes){target="_blank"}: crie cubos e indicadores e use tabelas dinâmicas para explorar dados.
 
 ## Especificações de relatórios no Campaign v7 {#v7-specificities}
@@ -71,7 +71,7 @@ No Campaign v7, a taxa de **Success** de uma entrega de email evolui da seguinte
 * Quando a tentativa de rejeição temporária é bem-sucedida, a taxa não é alterada e o log é **Enviado**.
 * Quando a tentativa falhar, a taxa diminui e o log é **Falha**.
 
-No Campaign v8, o cálculo é diferente quando o feedback por email é tratado pelo Serviço de feedback por email (EFS). Saiba mais em [taxas de atualização de dados e entrega de email](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/ac-reports/built-in-reports#data-freshness){target="_blank"}.
+No Campaign v8, o cálculo é diferente quando o feedback por email é tratado pelo Serviço de feedback por email (EFS). Saiba mais em [taxas de atualização de dados e entrega de email](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/analytics/reports/ac-reports/built-in-reports#data-freshness){target="_blank"}.
 
 ### Atualização de dados {#data-freshness}
 
