@@ -40,12 +40,18 @@ topic_v2:
     internal-label: Security
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: c91e1492fa82d528f1f69892a1714787bb592e19
+source-git-commit: 64e07f44352a5e0f6463e61cd3352c2193e553f3
 workflow-type: tm+mt
-source-wordcount: '295'
-ht-degree: 38%
+source-wordcount: '358'
+ht-degree: 46%
 ---
 # Privacidade e consentimento{#privacy-and-recommendations}
+
+>[!NOTE]
+>
+>Como parte da transição do Campaign v7 para o v8, o conjunto de documentações do Campaign Classic foi simplificado e reorganizado. Os recursos comuns agora estão disponíveis apenas no conjunto de documentações do Campaign v8. Para saber mais sobre o gerenciamento de privacidade, consulte a [documentação do Campaign v8](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/privacy/security){target=_blank}.
+>
+>[![imagem](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/privacy/security){target="_blank"}
 
 ## Recomendações gerais {#general-recommendations}
 
@@ -61,10 +67,10 @@ Reserve tempo para acessar a lista de [Verificação de segurança e privacidade
 
 Os seguintes tópicos de privacidade são comuns ao Campaign v7 e v8. Eles estão documentados na documentação do Campaign v8:
 
-* [Gerenciamento de privacidade](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/privacy/security#privacy-management){target="_blank"}: regulamentos (GDPR, CCPA, PDPA, LGPD, CASL, VCDPA e CPA), Direito de acesso e Direito ao esquecimento, gerenciamento de consentimento, retenção de dados e gerenciamento de direitos.
-* [Dados pessoais e personalidades](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/privacy/security#personal-data){target="_blank"}: as funções de Controlador de Dados, Processador de Dados e Titular de Dados.
-* [Recusar a venda de informações pessoais (CCPA)](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/privacy/privacy-ccpa){target="_blank"}: armazene e rastreie a opção de recusa da venda de dados pessoais.
-* [Recursos de rastreamento](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/privacy/security#tracking-capabilities){target="_blank"}: cookies, rastreamento de mensagens e rastreamento Web.
+* [Gerenciamento de privacidade](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/privacy/security#privacy-management){target="_blank"}: regulamentos (GDPR, CCPA, PDPA, LGPD, CASL, VCDPA e CPA), Direito de acesso e Direito ao esquecimento, gerenciamento de consentimento, retenção de dados e gerenciamento de direitos.
+* [Dados pessoais e personalidades](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/privacy/security#personal-data){target="_blank"}: as funções de Controlador de Dados, Processador de Dados e Titular de Dados.
+* [Recusar a venda de informações pessoais (CCPA)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/privacy/privacy-ccpa){target="_blank"}: armazene e rastreie a opção de recusa da venda de dados pessoais.
+* [Recursos de rastreamento](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/privacy/security#tracking-capabilities){target="_blank"}: cookies, rastreamento de mensagens e rastreamento Web.
 
 ## Privacidade no Campaign v7 {#v7-documentation}
 
