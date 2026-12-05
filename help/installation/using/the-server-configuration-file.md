@@ -729,7 +729,7 @@ Estes são os diferentes parâmetros do nó **ims**. Esta é a configuração pa
 
 Estes são os diferentes parâmetros do nó **javaScript**. Esta é a configuração do interpretador JavaScript.
 
-Para obter informações adicionais, consulte a [documentação sobre relatórios](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/actions-on-reports#memory-allocation){target="_blank"}.
+Para obter informações adicionais, consulte a [documentação sobre relatórios](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/actions-on-reports#memory-allocation){target="_blank"}.
 
 <table> 
  <thead> 
