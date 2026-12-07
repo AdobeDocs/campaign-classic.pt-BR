@@ -66,7 +66,7 @@ As seguintes etapas estão envolvidas:
 
 ### Etapa 1 - Seleção do mecanismo de banco de dados {#step-1---selecting-the-database-engine}
 
-Selecione o mecanismo de banco de dados entre os da lista suspensa.
+O Select exibe o mecanismo de banco de dados entre os que estão na lista suspensa.
 
 ![](assets/s_ncs_install_db_select_engine.png)
 
@@ -126,7 +126,7 @@ Você precisa definir as seguintes configurações:
 
 ### Etapa 4 - Pacotes a serem instalados {#step-4---packages-to-install}
 
-Selecione os pacotes que deseja instalar.
+Select os pacotes que deseja instalar.
 
 Consulte seu contrato de licença para verificar quais soluções e opções você tem direito a instalar, como &quot;Interaction&quot; ou &quot;Social Marketing&quot;.
 
@@ -225,7 +225,7 @@ Você precisa definir as seguintes configurações:
 
 ### Etapa 3 - Pacotes a serem instalados {#step-3---packages-to-install}
 
-Selecione os pacotes que deseja instalar.
+Select os pacotes que deseja instalar.
 
 Consulte seu contrato de licença para verificar quais soluções e opções você tem direito a instalar, como &quot;Interaction&quot; ou &quot;Leads&quot;.
 
