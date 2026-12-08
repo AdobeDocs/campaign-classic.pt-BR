@@ -43,7 +43,7 @@ topic_v2:
     internal-label: Privacy
 source-git-commit: c91e1492fa82d528f1f69892a1714787bb592e19
 workflow-type: tm+mt
-source-wordcount: '2181'
+source-wordcount: '2191'
 ht-degree: 2%
 ---
 # Proteção de privacidade de email no aplicativo de email do Apple
