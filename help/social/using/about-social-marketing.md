@@ -1,6 +1,6 @@
 ---
 product: campaign
-title: Sobre marketing social
+title: Integrar a redes sociais
 description: Saiba como usar o Campaign para interagir com os clientes via Twitter
 feature: Social Marketing
 audience: social
@@ -23,12 +23,12 @@ subfeature_v2:
     internal-label: Twitter integration
   - id: c35aa8ae-39a1-5077-a11b-97cb512e4004
     internal-label: Social Marketing
-source-git-commit: a43e591a565a18d79f583d975e3e812c5435b0c0
-workflow-type: ht
-source-wordcount: '99'
+source-git-commit: 7935eb10dc9985046ba216788ddf56ca379f726b
+workflow-type: tm+mt
+source-wordcount: '101'
 ht-degree: 100%
 ---
-# Sobre marketing social{#about-social-marketing}
+# Integrar a redes sociais{#about-social-marketing}
 
 O aplicativo **Gerenciamento de redes sociais** (marketing social) projetado para gerenciar redes sociais permite interagir com clientes e clientes potenciais pelo X (anteriormente conhecido como Twitter).
 
