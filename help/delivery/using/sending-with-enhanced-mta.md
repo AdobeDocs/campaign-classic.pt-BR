@@ -45,8 +45,8 @@ topic_v2:
     internal-label: Implementation
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 586c6688e2abd3b6e55389bd1fa219d2c596d07d
-workflow-type: ht
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
+workflow-type: tm+mt
 source-wordcount: '1446'
 ht-degree: 100%
 ---
@@ -144,7 +144,7 @@ As qualificações de rejeição na tabela **[!UICONTROL Delivery log qualificat
 >
 >O MTA aprimorado qualifica a rejeição de SMTP e envia essa qualificação de volta ao Campaign no formato de um código de rejeição mapeado para um motivo de rejeição e qualificação do Campaign.
 
-Para obter mais informações sobre qualificação de rejeição, consulte [esta seção](delivery-failures-quarantine.md#bounce-mail-qualification).
+Para obter mais informações sobre qualificação de rejeição, consulte [esta seção](delivery-failures-quarantine.md#bounce-mail-qualification-management).
 
 ### Entrega
 
@@ -181,11 +181,11 @@ Para obter mais informações sobre DKIM, consulte o [Manual de práticas recome
 
 Na exibição **[!UICONTROL Summary]** de um [painel](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/send/monitor/delivery-dashboard){target="_blank"} de entrega de email, a porcentagem de **[!UICONTROL Success]** começa em 100% e diminui progressivamente por todo o [período de validade](communication-channels.md) da entrega, conforme as rejeições temporárias e permanentes são relatadas do MTA aprimorado para o Campaign.
 
-De fato, todas as mensagens são exibidas como **[!UICONTROL Sent]** nos [logs de envio](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/send/monitor/delivery-dashboard#delivery-logs-and-history){target="_blank"} assim que são retransmitidas com êxito do Campaign para o MTA aprimorado. Elas permanecem com esse status, a menos que uma [rejeição](delivery-failures-quarantine.md#delivery-failure-types-and-reasons) para essas mensagens seja comunicada do MTA aprimorado para o Campaign.
+De fato, todas as mensagens são exibidas como **[!UICONTROL Sent]** nos [logs de envio](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/send/monitor/delivery-dashboard#delivery-logs-and-history){target="_blank"} assim que são retransmitidas com êxito do Campaign para o MTA aprimorado. Elas permanecem com esse status, a menos que uma [rejeição](delivery-failures-quarantine.md#understanding-delivery-failures) para essas mensagens seja comunicada do MTA aprimorado para o Campaign.
 
 Quando mensagens de rejeição permanente são relatadas do MTA aprimorado, seu status muda de **[!UICONTROL Sent]** para **[!UICONTROL Failed]** e a porcentagem de **[!UICONTROL Success]** é diminuída de maneira apropriada.
 
-Quando mensagens de rejeição temporária são relatadas do MTA aprimorado, elas ainda são exibidas como **[!UICONTROL Sent]** e a porcentagem de **[!UICONTROL Success]** ainda não é atualizada. As mensagens de rejeição temporária são então [tentadas](delivery-failures-quarantine.md#retries-after-a-delivery-temporary-failure) durante todo o período de validade da entrega:
+Quando mensagens de rejeição temporária são relatadas do MTA aprimorado, elas ainda são exibidas como **[!UICONTROL Sent]** e a porcentagem de **[!UICONTROL Success]** ainda não é atualizada. As mensagens de rejeição temporária são então [tentadas](communication-channels.md) durante todo o período de validade da entrega:
 
 * Se uma tentativa for bem-sucedida antes do fim do período de validade, o status da mensagem permanecerá como **[!UICONTROL Sent]** e a porcentagem de **[!UICONTROL Success]** permanecerá inalterada.
 

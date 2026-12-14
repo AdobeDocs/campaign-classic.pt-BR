@@ -37,10 +37,10 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 0fdce84d7da1ff42a406ace8f1a180f6a426646a
-workflow-type: ht
-source-wordcount: '388'
-ht-degree: 100%
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
+workflow-type: tm+mt
+source-wordcount: '368'
+ht-degree: 89%
 ---
 # Sobre o canal de correspondência direta{#about-direct-mail-channel}
 
@@ -67,15 +67,15 @@ Para saber mais sobre o canal de correspondência direta, consulte a [documenta�
 Conheça as principais etapas relacionadas à criação de entregas de email e definição de público-alvo **na documentação do Campaign v8**:
 
 * [Criar uma entrega de correspondência direta](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=pt-BR#creating-a-direct-mail-delivery){target="_blank"}: conheça as diferentes etapas necessárias para criar uma entrega de correspondência direta.
-* [Definir o público-alvo da correspondência direta](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=pt-BR#creating-a-direct-mail-delivery#defining-the-direct-mail-audience){target="_blank"}: saiba como definir o público da sua entrega de correspondência direta, identificando os perfis direcionados.
-* [Definir o conteúdo da correspondência direta](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=pt-BR#creating-a-direct-mail-delivery#defining-the-direct-mail-content){target="_blank"}: saiba como definir o conteúdo da sua entrega de correspondência direta, incluindo elementos de personalização e campos de dados.
+* [Definir o público-alvo da correspondência direta](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html#defining-the-direct-mail-audience){target="_blank"}: saiba como definir o público da sua entrega de correspondência direta, identificando os perfis direcionados.
+* [Definir o conteúdo da correspondência direta](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html#defining-the-direct-mail-content){target="_blank"}: saiba como definir o conteúdo da sua entrega de correspondência direta, incluindo elementos de personalização e campos de dados.
 
 >[!TAB Validação e envio de correspondência direta]
 
 Consulte estas páginas para saber como validar e enviar a entrega de correspondência direta **na documentação do Campaign v8**:
 
-* [Validar a entrega](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=pt-BR#creating-a-direct-mail-delivery#validating){target="_blank"}: saiba como verificar o resultado da análise e o conteúdo do arquivo de saída.
-* [Enviar a entrega](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=pt-BR#creating-a-direct-mail-delivery#start-delivery){target="_blank"}: saiba como enviar a entrega de correspondência direta, gerando o arquivo de extração.
+* [Validar a entrega](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=pt-BR#validating){target="_blank"}: saiba como verificar o resultado da análise e o conteúdo do arquivo de saída.
+* [Enviar a entrega](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html#start-delivery){target="_blank"}: saiba como enviar a entrega de correspondência direta, gerando o arquivo de extração.
 
 
 

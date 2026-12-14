@@ -1,6 +1,6 @@
 ---
 product: campaign
-title: Testar modelos de mensagem transacional
+title: Modelos de mensagem
 description: Saiba como gerenciar seed addresses em mensagens transacionais para visualizá-los e testá-los no Adobe Campaign Classic
 feature: Transactional Messaging, Message Center, Templates
 audience: message-center
@@ -26,12 +26,12 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 0fdce84d7da1ff42a406ace8f1a180f6a426646a
-workflow-type: ht
-source-wordcount: '298'
+source-git-commit: 7935eb10dc9985046ba216788ddf56ca379f726b
+workflow-type: tm+mt
+source-wordcount: '294'
 ht-degree: 100%
 ---
-# Testar modelos de mensagem transacional {#testing-message-templates}
+# Modelos de mensagem{#testing-message-templates}
 
 Quando seu [modelo de mensagem](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/send/real-time/transactional-template){target="_blank"} (documentação do Campaign v8) estiver pronto, siga as etapas abaixo para visualizá-lo e testá-lo.
 

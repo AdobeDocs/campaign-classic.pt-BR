@@ -41,7 +41,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d7e5f68c0d2e0b94fd5cfdf2981bed29f33d9f62
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
 workflow-type: tm+mt
 source-wordcount: '1721'
 ht-degree: 37%
@@ -57,7 +57,7 @@ ht-degree: 37%
 >
 >Esta página documenta a **configuração específica do Campaign Classic v7** para email de devolução e gerenciamento de quarentena em implantações híbridas e locais.
 
-## Compreensão de falhas de entrega
+## Compreensão de falhas de entrega {#understanding-delivery-failures}
 
 Para obter conceitos comuns de falha de entrega, tipos de erro e orientação para solução de problemas, consulte a [documentação de Noções básicas sobre falhas de entrega do Campaign v8](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/send/monitor/delivery-failures){target="_blank"}.
 
@@ -73,7 +73,7 @@ As mensagens de erro assíncronas são coletadas pela plataforma Adobe Campaign 
 
 >[!NOTE]
 >
->Para usuários do Campaign v8 Managed Cloud Services, a configuração da caixa de entrada de devolução é executada e gerenciada pela Adobe. Nenhuma configuração é necessária.
+>Para usuários do Campaign v8 Managed Cloud Services, a configuração da caixa de entrada de devolução é executada e gerenciada pelo Adobe. Nenhuma configuração é necessária.
 
 ### Gerenciamento de qualificação de email de devolução {#bounce-mail-qualification-management}
 
@@ -143,9 +143,9 @@ Para instalações locais, o MTA aplica uma única regra de **Gerenciamento de d
 <!--![](assets/tech_quarant_domain_rules_02.png)-->
 
 * Você pode escolher se ativa ou não determinados padrões de identificação e chaves de criptografia para verificar o nome do domínio, como **ID do remetente**, **DomainKeys**, **DKIM**, e **S/MIME**.
-* Os parâmetros de **retransmissão SMTP** permitem configurar o endereço IP e a porta de um servidor de retransmissão para um determinado domínio. Para obter mais informações, consulte [esta seção](../../installation/using/configuring-campaign-server.md#smtp-relay).
+* Os parâmetros de **retransmissão SMTP** permitem configurar o endereço IP e a porta de um servidor de retransmissão para um determinado domínio. Para obter mais informações, consulte [esta seção](../../installation/using/configuring-campaign-server.md).
 
-Se suas mensagens exibirem **[!UICONTROL on behalf of]** no endereço do remetente, não assine emails com a **ID do Remetente**, que é o padrão de autenticação de email proprietário obsoleto da Microsoft. Se a opção **[!UICONTROL Sender ID]** estiver habilitada, desmarque a caixa correspondente e entre em contato com o [Atendimento ao cliente da Adobe](https://helpx.adobe.com/br/enterprise/admin-guide.html/enterprise/using/support-for-experience-cloud.ug.html). Sua capacidade de entrega não será afetada.
+Se suas mensagens exibirem **[!UICONTROL on behalf of]** no endereço do remetente, não assine emails com a **ID do Remetente**, que é o padrão de autenticação de email proprietário obsoleto da Microsoft. Se a opção **[!UICONTROL Sender ID]** estiver habilitada, desmarque a caixa correspondente e entre em contato com o [Atendimento ao cliente da Adobe](https://helpx.adobe.com/enterprise/admin-guide.html/enterprise/using/support-for-experience-cloud.ug.html). Sua capacidade de entrega não será afetada.
 
 #### Gerenciamento de MX {#mx-management}
 
