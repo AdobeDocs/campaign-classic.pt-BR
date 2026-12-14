@@ -67,15 +67,15 @@ Para saber mais sobre o canal de correspondência direta, consulte a [documenta�
 Conheça as principais etapas relacionadas à criação de entregas de email e definição de público-alvo **na documentação do Campaign v8**:
 
 * [Criar uma entrega de correspondência direta](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=pt-BR#creating-a-direct-mail-delivery){target="_blank"}: conheça as diferentes etapas necessárias para criar uma entrega de correspondência direta.
-* [Definir o público-alvo da correspondência direta](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html#defining-the-direct-mail-audience){target="_blank"}: saiba como definir o público da sua entrega de correspondência direta, identificando os perfis direcionados.
-* [Definir o conteúdo da correspondência direta](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html#defining-the-direct-mail-content){target="_blank"}: saiba como definir o conteúdo da sua entrega de correspondência direta, incluindo elementos de personalização e campos de dados.
+* [Definir o público-alvo da correspondência direta](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=pt-BR#defining-the-direct-mail-audience){target="_blank"}: saiba como definir o público da sua entrega de correspondência direta, identificando os perfis direcionados.
+* [Definir o conteúdo da correspondência direta](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=pt-BR#defining-the-direct-mail-content){target="_blank"}: saiba como definir o conteúdo da sua entrega de correspondência direta, incluindo elementos de personalização e campos de dados.
 
 >[!TAB Validação e envio de correspondência direta]
 
 Consulte estas páginas para saber como validar e enviar a entrega de correspondência direta **na documentação do Campaign v8**:
 
 * [Validar a entrega](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=pt-BR#validating){target="_blank"}: saiba como verificar o resultado da análise e o conteúdo do arquivo de saída.
-* [Enviar a entrega](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html#start-delivery){target="_blank"}: saiba como enviar a entrega de correspondência direta, gerando o arquivo de extração.
+* [Enviar a entrega](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=pt-BR#start-delivery){target="_blank"}: saiba como enviar a entrega de correspondência direta, gerando o arquivo de extração.
 
 
 

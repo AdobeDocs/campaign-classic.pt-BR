@@ -49,11 +49,11 @@ Para saber mais sobre o canal de SMS, consulte a [documentação do Campaign v8]
 
 Saiba mais sobre as principais etapas para criar e enviar uma entrega de SMS **na documentação do Campaign v8**:
 
-* [Criar uma entrega de SMS](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/create-sms){target="_blank"}: saiba como criar uma entrega de SMS.
-* [Definir o conteúdo](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/sms-content){target="_blank"}: saiba como definir e personalizar o conteúdo de uma entrega de SMS.
-* [Select para o público-alvo](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/sms-audience){target="_blank"}: saiba como configurar o público-alvo de uma entrega de SMS.
-* [Enviar provas de SMS](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/sms-proofs){target="_blank"}: saiba como enviar provas de uma entrega de SMS.
-* [Enviar para o público](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/sms-send){target="_blank"}: saiba como enviar uma entrega de SMS para um público.
+* [Criar uma entrega de SMS](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/send/sms/create-sms){target="_blank"}: saiba como criar uma entrega de SMS.
+* [Definir o conteúdo](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/send/sms/sms-content){target="_blank"}: saiba como definir e personalizar o conteúdo de uma entrega de SMS.
+* [Select para o público-alvo](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/send/sms/sms-audience){target="_blank"}: saiba como configurar o público-alvo de uma entrega de SMS.
+* [Enviar provas de SMS](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/send/sms/sms-proofs){target="_blank"}: saiba como enviar provas de uma entrega de SMS.
+* [Enviar para o público](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/send/sms/sms-send){target="_blank"}: saiba como enviar uma entrega de SMS para um público.
 
 
 >[!TAB Configuração do canal de SMS]
@@ -62,9 +62,9 @@ Consulte estas páginas para saber como configurar o canal de SMS **na documenta
 
 * [Configurações de entrega de SMS](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/send/sms/config-sms/sms-delivery-settings){target="_blank"}: saiba como configurar uma entrega de SMS.
 * [Configurações de conta externa SMPP](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/send/sms/config-sms/smpp-external-account){target="_blank"}: saiba como configurar a conta externa SMPP.
-* [Validando uma conexão SMPP](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/config-sms/smpp-connection){target="_blank"}: saiba como validar uma conexão SMPP.
-* [Infraestrutura de mid-sourcing](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/config-sms/sms-mid-sourcing){target="_blank"}: saiba como configurar uma entrega de SMS em uma infraestrutura de mid-sourcing.
-* [Descrição do conector SMPP](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/config-sms/smpp-connector-delivery){target="_blank"}: Saiba mais sobre as configurações do conector SMPP em entregas.
+* [Validando uma conexão SMPP](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/send/sms/config-sms/smpp-connection){target="_blank"}: saiba como validar uma conexão SMPP.
+* [Infraestrutura de mid-sourcing](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/send/sms/config-sms/sms-mid-sourcing){target="_blank"}: saiba como configurar uma entrega de SMS em uma infraestrutura de mid-sourcing.
+* [Descrição do conector SMPP](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/send/sms/config-sms/smpp-connector-delivery){target="_blank"}: Saiba mais sobre as configurações do conector SMPP em entregas.
 
 
 >[!ENDTABS]
