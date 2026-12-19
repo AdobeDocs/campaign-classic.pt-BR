@@ -158,7 +158,7 @@ A tabela a seguir lista todos os pacotes integrados do Campaign.
   </tr> 
   <tr> 
    <td> Gerenciador de Conteúdo<br /> </td> 
-   <td> Cria informativos ou sites recorrentes e, em seguida, valida e publica suas mensagens. <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/about-content-management" target="_blank">Saiba Mais</a> <br /> </td> 
+   <td> Cria informativos ou sites recorrentes e, em seguida, valida e publica suas mensagens. <a href="https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/send/content-management/about-content-management" target="_blank">Saiba Mais</a> <br /> </td> 
    <td> </td>
   </tr> 
   <tr> 
