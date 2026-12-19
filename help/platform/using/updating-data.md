@@ -122,7 +122,7 @@ O conteúdo de uma lista pode ser exportado. Para configurar e executar a export
 
 ## Assinar um serviço {#subscribing-to-a-service}
 
-Na maioria dos casos, os destinatários assinam um boletim informativo por meio de uma página de destino dedicada, conforme explicado [nesta seção](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}. No entanto, os perfis dos destinatários filtrados podem assinar manualmente um serviço (boletim informativo ou Serviço Viral). Para fazer isso:
+Na maioria dos casos, os destinatários assinam um boletim informativo por meio de uma página de destino dedicada, conforme explicado [nesta seção](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}. No entanto, os perfis dos destinatários filtrados podem assinar manualmente um serviço (boletim informativo ou Serviço Viral). Para fazer isso:
 
 1. Selecione os destinatários que deseja assinar e clique com o botão direito do mouse.
 1. Selecione **[!UICONTROL Actions > Subscribe selection to a service]**.
@@ -152,4 +152,4 @@ Para verificar o processo, acesse a guia **[!UICONTROL Subscriptions]** nos perf
 
 >[!NOTE]
 >
->Para obter mais informações sobre como criar e configurar serviços de informações, consulte [esta página](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}.
+>Para obter mais informações sobre como criar e configurar serviços de informações, consulte [esta página](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}.

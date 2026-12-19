@@ -318,11 +318,11 @@ O nó **[!UICONTROL Administration / Platform / Options]** permite configurar as
  <tbody> 
   <tr> 
    <td> <span class="uicontrol">NcmRessourcesDir</span> <br /> </td> 
-   <td> Local dos recursos para publicação no console do cliente do Adobe Campaign. Consulte <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/formatting" target="_blank">esta seção</a>.<br /> </td> 
+   <td> Local dos recursos para publicação no console do cliente do Adobe Campaign. Consulte <a href="https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/send/content-management/formatting" target="_blank">esta seção</a>.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NcmRessourcesDirPreview</span> <br /> </td> 
-   <td> Local dos recursos para visualização no console do cliente do Adobe Campaign. Consulte <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/formatting" target="_blank">esta seção</a>.<br /> </td> 
+   <td> Local dos recursos para visualização no console do cliente do Adobe Campaign. Consulte <a href="https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/send/content-management/formatting" target="_blank">esta seção</a>.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NmsDelivery_DefaultIgnoredImage</span> <br /> </td> 
@@ -342,7 +342,7 @@ O nó **[!UICONTROL Administration / Platform / Options]** permite configurar as
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NcmPublishingDir</span> <br /> </td> 
-   <td> Pasta raiz para publicações.<br /> Para obter mais informações sobre a geração de conteúdo de HTML e Texto, consulte <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/using-a-content-template" target="_blank">esta seção</a>.<br /> </td> 
+   <td> Pasta raiz para publicações.<br /> Para obter mais informações sobre a geração de conteúdo de HTML e Texto, consulte <a href="https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/send/content-management/using-a-content-template" target="_blank">esta seção</a>.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">XtkImageUrl</span> <br /> </td> 

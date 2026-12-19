@@ -51,18 +51,18 @@ O Adobe Campaign permite que você crie e administre serviços de informações,
 
 >[!TAB Documentação de serviços e assinaturas]
 
-Para saber mais sobre serviços e assinaturas, consulte a [documentação do Campaign v8](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target=_blank}.
+Para saber mais sobre serviços e assinaturas, consulte a [documentação do Campaign v8](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target=_blank}.
 
 
-[![imagem](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}
+[![imagem](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}
 
 
 >[!TAB Assinaturas e compartilhamento]
 
 Saiba como gerenciar serviços, assinaturas e o compartilhamento de suas entregas **na documentação do Campaign v8**:
 
-* [Gerenciar assinaturas](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}: crie e administre serviços de informações e gerencie assinaturas.
-* [Marketing viral e social](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/viral-and-social-marketing){target="_blank"}: permitir que os recipients compartilhem suas entregas com a rede e controlem o compartilhamento.
+* [Gerenciar assinaturas](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}: crie e administre serviços de informações e gerencie assinaturas.
+* [Marketing viral e social](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/send/subscriptions-and-referrals/viral-and-social-marketing){target="_blank"}: permitir que os recipients compartilhem suas entregas com a rede e controlem o compartilhamento.
 
 
 >[!ENDTABS]
